@@ -1,0 +1,4 @@
+.venv/
+.codex-safe/
+__pycache__/
+*.pyc
